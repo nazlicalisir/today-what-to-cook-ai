@@ -1,0 +1,23 @@
+Networking has been disabled
+Starting project at C:\Users\nazli\Desktop\ProjeAdim
+React Compiler enabled
+Starting Metro Bundler
+Waiting on http://localhost:8082
+Logs for your project will appear below.
+Web node_modules\expo-router\entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 967ms node_modules\expo-router\node\render.js (975 modules)
+Web Bundled 2552ms node_modules\expo-router\entry.js (858 modules)
+Web node_modules\expo-router\entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 26ms node_modules\expo-router\node\render.js (1 module)
+Web Bundled 296ms node_modules\expo-router\entry.js (1 module)
+Web node_modules\expo-router\entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 1398ms node_modules\expo-router\node\render.js (1 module)
+Web Bundled 2408ms node_modules\expo-router\entry.js (1 module)
+Web Bundled 1149ms node_modules\expo-router\entry.js (851 modules)
+ LOG  [web] Logs will appear in the browser console
+Web node_modules\expo-router\entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 47ms node_modules\expo-router\node\render.js (1 module)
+Web Bundled 559ms node_modules\expo-router\entry.js (1 module)
+Web node_modules\expo-router\entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 53ms node_modules\expo-router\node\render.js (1 module)
+Web Bundled 500ms node_modules\expo-router\entry.js (1 module)
