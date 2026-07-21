@@ -1,49 +1,134 @@
 # 🍳 Today What To Cook AI
 
-An AI-powered mobile recipe sharing application developed with React Native, Expo and Firebase.
+An AI-powered social recipe sharing mobile application developed with **React Native**, **Expo**, and **Firebase**.
+
+This application allows users to discover recipes, share their own creations, interact with other users, and receive personalized recipe suggestions using Artificial Intelligence.
 
 ---
 
-## ✨ Features
+# ✨ Features
 
-- 🤖 AI recipe recommendations
-- 🥗 Ingredient-based recipe suggestions
-- 👤 User registration & login
-- ❤️ Favorite recipes
-- 💬 Comment system
-- 📷 Recipe image sharing
-- 🔍 Recipe search
-- 👨‍🍳 User profiles
+- 🤖 AI-powered Recipe Assistant
+- 🥕 Ingredient-based Recipe Recommendations
+- 🍽 Share Your Own Recipes
+- ❤️ Favorite Recipes
+- ⭐ Recipe Rating System
+- 💬 Comment System
+- 👥 Follow Other Users
+- 👨‍🍳 User Profiles
+- 🔍 Search Recipes
+- 📂 Category Filtering
+- 📷 Recipe Image Upload
+- 🔐 Firebase Authentication
+- 🔄 Password Reset
+- 🔑 Change Password
+- 📱 Responsive Mobile User Interface
 
 ---
 
-## 🛠 Technologies
+# 🛠 Technologies
 
 - React Native
 - Expo
-- Firebase Authentication
-- Firestore Database
 - Expo Router
-- TypeScript
+- Firebase Authentication
+- Cloud Firestore
 - JavaScript
+- TypeScript
 
 ---
 
-## 📱 Screenshots
+# 📱 Application Screenshots
 
-Screenshots will be added soon.
+## 📱 Application Screenshots
 
+<table>
+  <tr>
+    <td align="center">
+      <b>Login</b><br>
+      <img src="screenshots/login.jpeg" width="230">
+    </td>
+    <td align="center">
+      <b>Register</b><br>
+      <img src="screenshots/register.jpeg" width="230">
+    </td>
+    <td align="center">
+      <b>Home</b><br>
+      <img src="screenshots/home.jpeg" width="230">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Discover</b><br>
+      <img src="screenshots/discover.jpeg" width="230">
+    </td>
+    <td align="center">
+      <b>AI Assistant</b><br>
+      <img src="screenshots/ai-assistant.jpeg" width="230">
+    </td>
+    <td align="center">
+      <b>Recipe Detail</b><br>
+      <img src="screenshots/recipe-detail.jpeg" width="230">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Profile</b><br>
+      <img src="screenshots/profile.jpeg" width="230">
+    </td>
+  </tr>
+</table>
 ---
 
-## 🚀 Installation
+# 🚀 Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/nazlicalisir/today-what-to-cook-ai.git
+```
+
+Install dependencies
 
 ```bash
 npm install
+```
+
+Start the project
+
+```bash
 npx expo start
 ```
 
 ---
 
-## 👩‍💻 Developer
+# 📂 Project Structure
 
-Nazlı Çalışır
+```
+app/
+components/
+assets/
+hooks/
+constants/
+firebaseConfig.js
+```
+
+---
+
+# 🔮 Future Improvements
+
+- Push Notifications
+- Recipe Recommendation Improvements
+- User Messaging
+- Dark Mode
+- AI Meal Planning
+- Multi-language Support
+
+---
+
+# 👩‍💻 Developer
+
+Developed by **Nazlı Çalışır**
+
+GitHub:
+https://github.com/nazlicalisir
