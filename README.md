@@ -128,7 +128,7 @@ firebaseConfig.js
 
 # 👩‍💻 Developer
 
-Developed by **Nazlı Çalışır**
+Developed by **Nazlıcan Çalışır**
 
 GitHub:
 https://github.com/nazlicalisir
