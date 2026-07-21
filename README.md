@@ -38,7 +38,7 @@ This application allows users to discover recipes, share their own creations, in
 
 ---
 
-# 📱 Application Screenshots
+
 
 ## 📱 Application Screenshots
 
